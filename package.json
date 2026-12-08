@@ -1,0 +1,25 @@
+{
+  "name": "banking-accessibility-suite",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "npx playwright test",
+    "test:scan": "npx playwright test tests/accessibility/wcag-full-scan.spec.ts",
+    "test:login": "npx playwright test tests/accessibility/pages/login.spec.ts",
+    "test:register": "npx playwright test tests/accessibility/pages/register.spec.ts",
+    "test:about": "npx playwright test tests/accessibility/pages/about.spec.ts",
+    "test:keyboard": "npx playwright test tests/accessibility/components/keyboard-nav.spec.ts",
+    "test:headed": "npx playwright test --headed",
+    "report": "npx playwright show-report accessibility-report"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
+    "@playwright/test": "^1.65.2",
+    "typescript": "^7.0.2"
+  }
+}
